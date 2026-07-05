@@ -3,7 +3,7 @@
 export const SITE_IMAGES = {
   hero: {
     src: "/images/hero.png",
-    alt: "Elegant nude coffin gel manicure at Gloss Nails Liandi",
+    alt: "Elegant baby boomer ombré manicure at Gloss Nails Liandi",
   },
   about: {
     src: "/images/about.png",
