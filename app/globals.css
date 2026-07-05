@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-cream: #f5efe7;
+  --color-blush-pink: #f4c6d0;
+  --color-mocha-brown: #6b4226;
+  --color-deep-brown: #3e2a1e;
+  --color-rose-red: #c63b3b;
+  --color-charcoal-ink: #1a1a1a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-deep-brown font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif text-mocha-brown;
+  }
+}
+
+@layer utilities {
+  .arch-mask {
+    border-radius: 50% 50% 0 0 / 18% 18% 0 0;
+    overflow: hidden;
+  }
+
+  .arch-mask-lg {
+    border-radius: 50% 50% 0 0 / 22% 22% 0 0;
+    overflow: hidden;
+  }
+}
